@@ -11,6 +11,8 @@ bash baslat.sh   # ağı aç
 bash durdur.sh   # ağı kapat
 ```
 
+Broadcom kartta (`wl` sürücüsü) `baslat.sh` çalışmazsa, internete bağlıyken: `bash broadcom-baslat.sh`
+
 - Ethernet kablosunu çıkarın. Ağ açıkken laptopun Wi-Fi interneti kesilir, `durdur.sh` sonrası normale döner.
 - Ağ şifresizdir, yakındaki herkes bağlanabilir. İşiniz bitince kapatın.
 - NetworkManager ve `dnsmasq` gerekir. Eksikse script ne kurulacağını yazar.
